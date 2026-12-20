@@ -151,13 +151,4 @@ Complaint Help-desk Ticket System/
 
 ---
 
-## Member Contributions
 
-*(Replace placeholders A–D with actual group member names and GitHub handles before submission.)*
-
-| Member | Primary Ownership |
-| --- | --- |
-| Member A | `database.sql`, `db.c`, startup load, `resync` |
-| Member B | `bst.c` (incl. `rebuildBalanced`), `sort.c`, `report.c`, `staff.c` |
-| Member C | `queue.c`, `ticket.c` (raise, exact-queue assign, close), `nextTicket` |
-| Member D | `comments.c`, `utils.c` (bounded `readInt` + `strtoll`), `main.c`, `README.md` |
