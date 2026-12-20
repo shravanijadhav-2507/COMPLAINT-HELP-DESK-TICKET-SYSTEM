@@ -82,7 +82,7 @@ Copy-Item config.example.h config.h
 
 ```c
 #define DB_HOST "localhost"
-#define DB_USER "helpdesk_user"
+#define DB_USER "your_username"
 #define DB_PASS "your_password"
 #define DB_NAME "helpdesk_db"
 #define DB_PORT 0
