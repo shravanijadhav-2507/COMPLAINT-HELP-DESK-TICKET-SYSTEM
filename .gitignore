@@ -1,0 +1,17 @@
+# Compiled outputs
+helpdesk
+helpdesk.exe
+test_structures
+test_structures.exe
+*.o
+*.obj
+*.out
+
+# Local MySQL credentials
+config.h
+
+# IDE / OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
