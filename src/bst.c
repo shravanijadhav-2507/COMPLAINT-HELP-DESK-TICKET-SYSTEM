@@ -97,14 +97,7 @@ struct Ticket *buildBalanced(struct Ticket **arr, int lo, int hi) {
     return node;
 }
 
-int floorLog2(int x) {
-    int res = 0;
-    while (x > 1) {
-        x >>= 1;
-        res++;
-    }
-    return res;
-}
+
 
 int shouldRebuild(int depth, int count) {
     if (count < BST_REBUILD_MIN_COUNT) {
